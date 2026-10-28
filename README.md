@@ -3,6 +3,7 @@
 
 ## Currently
 * **Research Engineer Intern @ AxiomMath**
+* **Contributor to Physlib**
   
 ## Tools used
 * **System:** Artix
