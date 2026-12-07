@@ -2,7 +2,6 @@
 **Theoretical Physics @ Trinity College Dublin**
 
 ## Currently
-* **Research Engineer Intern @ AxiomMath**
 * **Contributor to Physlib**
   
 ## Tools used
@@ -12,7 +11,8 @@
 
 <details>
 <summary><b>Archive</b></summary>
-  
+
+* **Research Engineer Intern @ AxiomMath**
 * **System:** Gentoo Linux
 * **PhysLib:** Formalizing Ideal Fluids in Lean 4
 * Student researcher @ Astronomical Observatory of the University of Warsaw (OAUW)
